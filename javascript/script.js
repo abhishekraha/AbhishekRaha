@@ -158,10 +158,17 @@ $(document).ready(function () {
             {
                 name: "Track My Market",
                 type: "Ultra-Low Latency Aeron IPC Market Data Engine",
-                stack: ["Java 25", "Aeron IPC", "SBE v1", "Virtual Threads", "Docker", "Nginx", "TradingView Lightweight Charts"],
+                stack: ["Java 25", "Aeron IPC", "SBE v1", "Virtual Threads", "AES-256-GCM", "PostgreSQL", "Docker", "Nginx"],
                 transit_latency: "< 850 nanoseconds",
                 live_url: "https://abhishekraha.github.io/track-my-market/",
                 repo: "https://github.com/abhishekraha/track-my-market"
+            },
+            {
+                name: "Tax Desk",
+                type: "Browser-Based Capital Gains & FIFO Portfolio Estimator",
+                stack: ["ES Modules", "GitHub Pages", "FIFO Tax Engine", "localStorage", "Cloudflare Worker"],
+                live_url: "https://abhishekraha.github.io/tax-desk/",
+                repo: "https://github.com/abhishekraha/tax-desk"
             },
             {
                 name: "SimpleCredentialManager (SCM)",
@@ -223,7 +230,7 @@ $(document).ready(function () {
             case "help":
                 appendTerminalOutput(`
 <span class="term-yellow">Available Commands:</span>
-  <span class="term-cyan">projects</span>      - Explore spotlight repositories (Track My Market, SCM & Avro-Studio)
+  <span class="term-cyan">projects</span>      - Explore spotlight repositories (Track My Market, Tax Desk, SCM & Avro-Studio)
   <span class="term-cyan">summary</span>       - Display Senior Backend Engineer profile & background
   <span class="term-cyan">ai</span>           - Learn about how I use AI coding agents in development
   <span class="term-cyan">stack</span>        - List primary languages (Java, Python) and cloud stack
@@ -245,18 +252,24 @@ $(document).ready(function () {
 <span class="term-yellow">📁 SPOTLIGHT REPOSITORIES & WORKS:</span>
   1. <span class="term-green">Track My Market</span>
      • Type: Ultra-Low Latency Aeron IPC Financial Market Data Engine
-     • Stack: Java 25 (Virtual Threads), Real Logic Aeron IPC, SBE v1, Nginx Proxy, TradingView Charts
+     • Stack: Java 25 (Virtual Threads), Aeron IPC, SBE v1, AES-256-GCM Encrypted Store, PostgreSQL Migration, Portfolio &amp; Tax Engine
      • Latency: &lt; 850ns transit latency over shared memory IPC, 0.00ms GC stalls
      • Live App: <a href="https://abhishekraha.github.io/track-my-market/" target="_blank" class="term-cyan">https://abhishekraha.github.io/track-my-market/</a>
      • Repo: <a href="https://github.com/abhishekraha/track-my-market" target="_blank" class="term-yellow">github.com/abhishekraha/track-my-market</a>
 
-  2. <span class="term-green">SimpleCredentialManager (SCM)</span>
+  2. <span class="term-green">Tax Desk</span>
+     • Type: Standalone Zero-Backend Capital Gains &amp; FIFO Portfolio Estimator (GitHub Pages)
+     • Stack: ES Modules, FIFO Engine (IN, US, AE, RU), localStorage, JSON/CSV I/O, Cloudflare Worker CORS Proxy
+     • Live App: <a href="https://abhishekraha.github.io/tax-desk/" target="_blank" class="term-cyan">https://abhishekraha.github.io/tax-desk/</a>
+     • Repo: <a href="https://github.com/abhishekraha/tax-desk" target="_blank" class="term-yellow">github.com/abhishekraha/tax-desk</a>
+
+  3. <span class="term-green">SimpleCredentialManager (SCM)</span>
      • Type: Sovereign, Zero-Cloud Password & 2FA Vault
      • Stack: Cryptography, Argon2id, Two-Tier Envelope Encryption, SQLite WAL, RFC 6238 TOTP
      • Live App: <a href="https://abhishekraha.github.io/SimpleCredentialManager/" target="_blank" class="term-cyan">https://abhishekraha.github.io/SimpleCredentialManager/</a>
      • Repo: <a href="https://github.com/abhishekraha/SimpleCredentialManager" target="_blank" class="term-yellow">github.com/abhishekraha/SimpleCredentialManager</a>
 
-  3. <span class="term-green">Avro-Studio</span>
+  4. <span class="term-green">Avro-Studio</span>
      • Type: Visual Avro IDL Schema Restructurer & Data Studio
      • Stack: Apache Avro, IDL Parsing, BigQuery Schema Generator, Compatibility Engine
      • Live App: <a href="https://abhishekraha.github.io/avro-studio/" target="_blank" class="term-cyan">https://abhishekraha.github.io/avro-studio/</a>
