@@ -277,13 +277,13 @@ Type <span class="term-yellow">'help'</span> to see available commands or click 
                         <h3 class="project-title">Track My Market</h3>
                         <p class="project-tagline">Ultra-Low Latency Aeron IPC Market Data Engine</p>
                         <p class="project-desc">
-                            Ultra-low latency financial market data streaming engine powered by embedded Real Logic Aeron IPC (&lt; 850ns bus transit), zero-allocation Simple Binary Encoding (SBE v1), and Java 25 Virtual Threads. Delivers real-time quotes across NSE/BSE and global indices with zero KYC, zero Demat, and zero API keys.
+                            Ultra-low latency financial market data streaming engine powered by embedded Real Logic Aeron IPC (&lt; 850ns bus transit), zero-allocation Simple Binary Encoding (SBE v1), and Java 25 Virtual Threads. Includes AES-256-GCM encrypted local storage, PostgreSQL migration, rule-based Telegram alerts, and a Portfolio P&amp;L &amp; Capital Gains Tax Estimator.
                         </p>
 
                         <div class="project-feature-list" style="border-left-color: #f59e0b;">
-                            <div class="project-feature-item"><i class="fa fa-bolt" style="color: #f59e0b;"></i> Real Logic Aeron IPC &bull; Sub-Microsecond Shared Memory</div>
-                            <div class="project-feature-item"><i class="fa fa-microchip" style="color: #f59e0b;"></i> Zero-Allocation SBE v1 Direct Buffer Encoding</div>
-                            <div class="project-feature-item"><i class="fa fa-line-chart" style="color: #f59e0b;"></i> Java 25 Virtual Threads &bull; 10k+ SSE Concurrent Streams</div>
+                            <div class="project-feature-item"><i class="fa fa-bolt" style="color: #f59e0b;"></i> Real Logic Aeron IPC &amp; Zero-Allocation SBE v1 (&lt; 850ns)</div>
+                            <div class="project-feature-item"><i class="fa fa-lock" style="color: #f59e0b;"></i> AES-256-GCM Encrypted Local Store &amp; Live PostgreSQL Migration</div>
+                            <div class="project-feature-item"><i class="fa fa-calculator" style="color: #f59e0b;"></i> Portfolio P&amp;L, Telegram Alerts &amp; Multi-Country Tax Estimator</div>
                         </div>
 
                         <div class="project-tech-tags">
@@ -291,9 +291,9 @@ Type <span class="term-yellow">'help'</span> to see available commands or click 
                             <span class="project-tag">Aeron IPC</span>
                             <span class="project-tag">SBE v1</span>
                             <span class="project-tag">Virtual Threads</span>
-                            <span class="project-tag">Nginx Ingress</span>
+                            <span class="project-tag">AES-256-GCM</span>
+                            <span class="project-tag">PostgreSQL</span>
                             <span class="project-tag">Docker Compose</span>
-                            <span class="project-tag">TradingView Charts</span>
                         </div>
                     </div>
 
@@ -306,6 +306,60 @@ Type <span class="term-yellow">'help'</span> to see available commands or click 
                             <i class="fa fa-window-maximize"></i> Open
                         </button>
                         <a href="https://github.com/abhishekraha/track-my-market" target="_blank" class="btn-project-github">
+                            <i class="fa fa-github"></i> GitHub Repo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Tax Desk -->
+                <div class="project-spotlight-card">
+                    <div class="project-card-header">
+                        <div class="project-badge-tech" style="border-color: rgba(56, 189, 248, 0.4); color: #38bdf8; background: rgba(56, 189, 248, 0.08);">
+                            <span class="sys-pulse-dot" style="background:#38bdf8;box-shadow:0 0 10px #38bdf8;"></span>
+                            <span>FINTECH &bull; ZERO-BACKEND</span>
+                        </div>
+                        <div class="project-ext-links">
+                            <a href="https://github.com/abhishekraha/tax-desk" target="_blank" class="project-icon-link" title="View Source on GitHub">
+                                <i class="fa fa-github"></i>
+                            </a>
+                            <a href="https://abhishekraha.github.io/tax-desk/" target="_blank" class="project-icon-link" title="Open in New Tab">
+                                <i class="fa fa-external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-card-body">
+                        <h3 class="project-title">Tax Desk</h3>
+                        <p class="project-tagline">Browser-Based Capital Gains &amp; FIFO Portfolio Estimator</p>
+                        <p class="project-desc">
+                            Standalone zero-backend web application hosted on GitHub Pages for multi-lot FIFO portfolio tracking and capital-gains tax simulation across India (IN), United States (US), UAE (AE), and Russia (RU). Runs 100% locally in your browser with JSON/CSV import-export and optional Cloudflare Worker live quote support.
+                        </p>
+
+                        <div class="project-feature-list" style="border-left-color: #38bdf8;">
+                            <div class="project-feature-item"><i class="fa fa-calculator" style="color: #38bdf8;"></i> Multi-Lot FIFO Allocation &amp; LTCG Wait Relief Projections</div>
+                            <div class="project-feature-item"><i class="fa fa-globe" style="color: #38bdf8;"></i> Country-Specific Rules (IN, US, AE, RU) &amp; Foreign Asset Detection</div>
+                            <div class="project-feature-item"><i class="fa fa-database" style="color: #38bdf8;"></i> Browser localStorage, JSON/CSV I/O &amp; Cloudflare Worker Proxy</div>
+                        </div>
+
+                        <div class="project-tech-tags">
+                            <span class="project-tag">ES Modules</span>
+                            <span class="project-tag">GitHub Pages</span>
+                            <span class="project-tag">FIFO Tax Engine</span>
+                            <span class="project-tag">localStorage</span>
+                            <span class="project-tag">Cloudflare Worker</span>
+                            <span class="project-tag">Node Test</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card-footer">
+                        <button class="btn-project-preview open-repo-modal-btn" 
+                                data-title="Tax Desk"
+                                data-subtitle="Browser-Based Capital Gains & FIFO Portfolio Estimator"
+                                data-url="https://abhishekraha.github.io/tax-desk/"
+                                data-repo="https://github.com/abhishekraha/tax-desk">
+                            <i class="fa fa-window-maximize"></i> Open
+                        </button>
+                        <a href="https://github.com/abhishekraha/tax-desk" target="_blank" class="btn-project-github">
                             <i class="fa fa-github"></i> GitHub Repo
                         </a>
                     </div>
